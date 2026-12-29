@@ -1,0 +1,22 @@
+{
+  "name": "md-docs-site",
+  "version": "1.0.0",
+  "description": "Gerador de site estático a partir de Markdown, com seções colapsáveis e busca de termos local (sem backend).",
+  "main": "build.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "build": "node build.js docs dist",
+    "serve": "node serve.js dist 5000",
+    "start": "npm run build && npm run serve"
+  },
+  "keywords": ["markdown", "docs", "static-site", "search"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "markdown-it": "^14.3.0",
+    "markdown-it-anchor": "^9.2.1"
+  }
+}

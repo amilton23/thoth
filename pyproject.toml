@@ -1,0 +1,29 @@
+[project]
+name = "thoth"
+version = "0.1.0"
+description = "Thoth is a framework that helps you document your development seamlessly and with reliability for you to choose the best layout or format for your needs."
+readme = "README.md"
+requires-python = ">=3.11"
+
+dependencies = [
+    "langgraph",
+    "langchain-core",
+    "langchain-openai",
+    "python-dotenv",
+    "requests",
+    "langgraph-cli>=0.4.27",
+    "mcp",
+]
+
+[project.optional-dependencies]
+dev = [
+    "langgraph-cli[inmem]",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
